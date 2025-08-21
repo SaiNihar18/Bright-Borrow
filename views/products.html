@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - BrightBorrow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <img src="/images/logo.png" alt="BrightBorrow Logo">
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/products">Products</a>
+      <a href="/tutorials">Tutorials</a>
+      <a href="/contact">Contact</a>
+      <a href="/login">Login</a>
+      <a href="/signup">Sign Up</a>
+      <a href="/cart">Cart</a>
+    </div>
+  </nav>
+
+  <section class="filters">
+    <select>
+      <option>Sort: Low to High</option>
+      <option>Sort: High to Low</option>
+    </select>
+    <select>
+      <option>Filter: All</option>
+      <option>STEM Kits</option>
+      <option>Lab Equipment</option>
+      <option>Creative Tools</option>
+    </select>
+  </section>
+
+  <section class="product-grid">
+    <div class="product-card">
+      <img src="/images/breadboard.jpg" alt="Breadboard">
+      <h3>Breadboard</h3>
+      <p>Rent for ₹50/week</p>
+      <button class="btn" onclick="addToCart('Breadboard', 50)">Add to Cart</button>
+      <a href="/product-detail" class="btn">View Details</a>
+    </div>
+    <div class="product-card">
+      <img src="/images/arduino.jpg" alt="Arduino Kit">
+      <h3>Arduino Kit</h3>
+      <p>Rent for ₹200/week</p>
+      <button class="btn" onclick="addToCart('Arduino Kit', 200)">Add to Cart</button>
+      <a href="/product-detail" class="btn">View Details</a>
+    </div>
+    <div class="product-card">
+      <img src="/images/microscope.jpg" alt="Microscope">
+      <h3>Microscope</h3>
+      <p>Rent for ₹300/week</p>
+      <button class="btn" onclick="addToCart('Microscope', 300)">Add to Cart</button>
+      <a href="/product-detail" class="btn">View Details</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 BrightBorrow. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

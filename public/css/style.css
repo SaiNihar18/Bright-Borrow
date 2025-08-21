@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  :root {
+    --primary: #1e90ff;
+    --secondary: #f5f6fa;
+    --text: #333;
+    --accent: #ff6b6b;
+  }
+  
+  body {
+    color: var(--text);
+    line-height: 1.6;
+  }
+  
+  .navbar {
+    background: var(--primary);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+  }
+  
+  .navbar img {
+    height: 40px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+  }
+  
+  .nav-links a:hover {
+    color: var(--accent);
+  }
+  
+  .hero {
+    background: var(--secondary);
+    padding: 3rem;
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin: 1rem 0;
+  }
+  
+  .btn {
+    background: var(--accent);
+    color: white;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+  
+  .btn:hover {
+    background: #e65b5b;
+  }
+  
+  .product-grid, .cart-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 2rem;
+  }
+  
+  .product-card, .cart-item {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .product-card img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+  
+  .product-card h3, .cart-item h3 {
+    margin: 0.5rem 0;
+  }
+  
+  .filters {
+    padding: 1rem;
+    background: var(--secondary);
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .filters select {
+    padding: 0.5rem;
+    border-radius: 5px;
+  }
+  
+  form {
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: var(--secondary);
+    border-radius: 10px;
+  }
+  
+  form input, form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    width: 100%;
+  }
+  
+  section {
+    padding: 2rem;
+  }
+  
+  @media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+    }
+    .nav-links {
+      margin-top: 1rem;
+    }
+  }
